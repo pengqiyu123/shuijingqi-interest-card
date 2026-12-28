@@ -1,6 +1,6 @@
 # 水井棋围线对战 · 抖音兴趣卡开源复盘
 
-一张从零做到上线的**抖音兴趣卡（个人页作品）**完整复盘：把童年「水井棋 / 围线棋」做成青墨鎏金风的竖屏小游戏，含 3 种对战模式、9 关闯关、原创 Q 版角色「小井鱼」，并把这一路踩过的坑沉淀成 **4 个可复用 AI Skills**。
+一张从零做到上线的**抖音兴趣卡（个人页作品）**完整复盘：把童年「水井棋 / 围线棋」做成青墨鎏金风的竖屏小游戏，含 3 种对战模式、9 关闯关、原创 Q 版角色「小井鱼」，并把这一路踩过的坑沉淀成 **5 个可复用 AI Skills**。
 
 - 作品名：**水井棋围线对战**（卡面标题「围线水井棋」，简介：点子连线围线棋益智小游戏，支持 AI 对战、双人对战和九关闯关，围住格子得分）
 - 形态：抖音个人页作品（兴趣卡 + 落地页一体）
@@ -13,13 +13,15 @@
 | --- | --- |
 | [docs/PROJECT_RETRO.md](docs/PROJECT_RETRO.md) | 项目复盘：玩法、演进时间线、决策记录、15 条踩坑清单、难度实测数据、后续 TODO |
 | [docs/LAYOUT_NOTES.md](docs/LAYOUT_NOTES.md) | 竖屏布局手册：竖盘转置、棋盘自适应公式、flex 约束、宿主安全区动态测量、结算浮层与点击热区 |
-| [skills/](skills/README.md) | 4 个可复用 AI Skills（SKILL.md），可直接丢给任意 coding agent 使用 |
+| [docs/AI_PLAYTEST_BEFORE_PUBLISH.md](docs/AI_PLAYTEST_BEFORE_PUBLISH.md) | **发布前最后一关：让 AI 自己玩一遍再发布**的门禁经验、9 关实测记录与坑 |
+| [skills/](skills/README.md) | 5 个可复用 AI Skills（SKILL.md），可直接丢给任意 coding agent 使用 |
 | [project/](project/README.md) | 产物：DESIGN.md 设计规范、feed 配置、核心源码与结构说明 |
 
 ## 可复用 AI Skills
 
 | Skill | 一句话用途 |
 | --- | --- |
+| [`interest-card-playtest-gate`](skills/interest-card-ai-playtest-gate/SKILL.md) | **发布前让 AI 自己逐关实打通关**：提示/悔棋通关、逐关截图、按钮点通、控制台零报错再 precheck/publish |
 | [`interest-card-portrait-layout`](skills/interest-card-portrait-layout/SKILL.md) | 兴趣卡竖屏小游戏三模式布局：竖盘、自适应棋盘、上下留白对称、安全区、超瘦高棋盘点击陷阱 |
 | [`interest-card-level-design`](skills/interest-card-level-design/SKILL.md) | 关卡与 AI 难度曲线：尺寸递进排关、困难只放人机、9 关同步清单、逐关可通关验收 |
 | [`interest-card-character-ip`](skills/interest-card-character-ip/SKILL.md) | 卡通角色版权自查 + 「同画风结构变种」改形象流程（不从零生成、不只换色） |
@@ -42,7 +44,7 @@
 
 ## 截图
 
-运行截图（人机/双人/闯关/结算/关卡选择）保存在原工程的 `.dycard/artifacts/browser/default/`（如 `v7-ai.png`、`v7-card-post.png`、`v7-lv1.png` …），未随仓库分发，可按 [docs/PROJECT_RETRO.md](docs/PROJECT_RETRO.md) 的「复现」一节重新截取。
+运行截图（人机/双人/闯关/结算/关卡选择）保存在原工程的 `.dycard/artifacts/browser/default/`（如 `v8-lv1-win.png` … `v8-lv9-win.png`、`v8-levels.png`、`v8-final-ai.png`），未随仓库分发，可按 [docs/PROJECT_RETRO.md](docs/PROJECT_RETRO.md) 的「复现」一节重新截取。
 
 ## 许可与声明
 
