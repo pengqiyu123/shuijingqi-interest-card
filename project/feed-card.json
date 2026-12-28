@@ -1,0 +1,25 @@
+{
+  "AppID": "tt6bf11d4cf5beb32a01",
+  "CardAppID": "ttbbe6cd5b25a9633e22",
+  "PlanName": "信息流推荐 - 水井棋围线对战",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7724300138918906675_ext/64443dade053.png",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7724300138918906675_ext/b61852ed7b84.m4a",
+  "Button": "开始闯关",
+  "RecommendReasonPrefix": "围线",
+  "RecommendReasonSuffix": "水井棋",
+  "PrimaryColor": "#172525",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://www.iesdouyin.com/share/microapp/?token=ODUwRDhCRkI0QkU4NzZqdm80cWJp&share_channel=copy"
+    }
+  ],
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "pause",
+    "bgm_ducking_volume": 0.2
+  }
+}
